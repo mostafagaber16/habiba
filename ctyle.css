@@ -1,0 +1,40 @@
+body {
+    margin: 0;
+    background-color: #000; /* خلفية سوداء */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    width: 600px;
+    height: 600px;
+}
+
+.love-word {
+    position: absolute;
+    color: #ea80b0; /* لون وردي */
+    font-size: 1rem;
+    font-family: Arial, sans-serif;
+    white-space: nowrap;
+    text-shadow: 0 0 10px #ffb3d9;
+    opacity: 0;
+    animation: heart-anim 4s infinite linear;
+}
+
+@keyframes heart-anim {
+    0% {
+        opacity: 0;
+        transform: translateY(0) scale(0.8);
+    }
+    30% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+        transform: translateY(-50px) scale(1.1); /* بتتحرك لفوق وهي بتكبر شوية */
+    }
+}
